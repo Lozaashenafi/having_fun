@@ -180,7 +180,7 @@ export default function LoginPage() {
                 </label>
                 <input
                   type={showPassword ? "text" : "password"}
-                  className="w-full border-b border-gray-300 py-3 focus:border-black outline-none transition-colors bg-transparent"
+                  className="w-full border-b border-gray-800 py-3 focus:border-black outline-none transition-colors bg-transparent"
                   placeholder="••••••••"
                 />
                 <button
